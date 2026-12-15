@@ -21,5 +21,5 @@ The museum SHALL be able to register a loan request received from another museum
 The museum SHALL be able to review a loan request after it has been registered.
 
 #### Scenario: Review an available registered request
-- **WHEN** museum staff select a registered loan request
-- **THEN** the staff can review the request
+- **WHEN**  a loan request has been registered
+- **THEN** the museum can review the request
