@@ -56,6 +56,21 @@ Every loan SHALL be approved by the head of the registrar's office.
 - **WHEN** a loan is approved
 - **THEN** the approval is given by the head of the registrar's office
 
+#### Scenario: Loan not yet approved
+- **WHEN** a loan has not been approved by the head of the registrar's office
+- **THEN** the loan cannot proceed
+
+### Requirement: Director approval for high-value works
+The system SHALL require the director's approval, in addition to the head of the registrar's office's approval, for loans of works worth more than 100000 euros.
+
+#### Scenario: Work worth 150000 euros
+- **WHEN** a loan includes a work worth 150000 euros
+- **THEN** the director's approval is required as well
+
+#### Scenario: Work worth 50000 euros
+- **WHEN** a loan includes a work worth 50000 euros
+- **THEN** the director's approval is not required
+
 ### Requirement: Maximum loan duration
 A loan SHALL last six months at most.
 
@@ -66,6 +81,10 @@ A loan SHALL last six months at most.
 #### Scenario: Loan duration exceeds the limit
 - **WHEN** a proposed loan duration exceeds six months
 - **THEN** the duration does not satisfy the maximum loan duration
+
+#### Scenario: Seven-month loan
+- **WHEN** a loan is set for seven months
+- **THEN** the system does not accept that duration
 
 ### Requirement: Arrange approved loan insurance
 The museum SHALL manage arranging insurance for an approved artwork loan.
