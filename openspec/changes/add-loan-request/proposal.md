@@ -24,3 +24,7 @@ None.
 ## Impact
 
 This change affects loan request registration and review rules. It introduces three validation points: borrower type, artwork type, and receipt timing relative to the exhibition opening date. Existing loan approval, duration, insurance, agreement, and condition-report behavior remains unchanged.
+
+## Open questions (not confirmed in interview 2)
+- What information does a request contain (dates, works, contact)?
+- Can a request that arrives less than 30 days before the opening be accepted as an exception?
