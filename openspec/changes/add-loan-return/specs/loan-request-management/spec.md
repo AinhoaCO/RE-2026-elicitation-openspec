@@ -1,54 +1,36 @@
-# Spec Delta
-
 ## ADDED Requirements
 
-### Requirement: Return condition comparison
-On return, the conservator SHALL compare the work with the condition report made before it left.
+### Requirement: Condition check on return
+The system SHALL require the conservator to compare each returned work with the condition report made before it left.
 
-#### Scenario: Returned work matches its condition report
-- **WHEN** the conservator finds no differences between the returned work and its pre-loan condition report
-- **THEN** the work passes its return condition comparison
+#### Scenario: Work returned
+- **WHEN** a work comes back from a loan
+- **THEN** the conservator compares its condition with the report made before it left
 
-#### Scenario: Returned work differs from its condition report
-- **WHEN** the conservator identifies a difference between the returned work and its pre-loan condition report
-- **THEN** the work does not pass the return condition comparison without incident handling
+### Requirement: Damage reporting
+The system SHALL require the borrower to report any damage to the museum within 24 hours.
 
-### Requirement: Damage reporting deadline
-The borrower SHALL report any damage within 24 hours of discovering it.
+#### Scenario: Damage reported in time
+- **WHEN** the borrower reports damage 10 hours after it is found
+- **THEN** the report meets the 24-hour rule
 
-#### Scenario: Damage reported within 24 hours
-- **WHEN** the borrower reports damage no later than 24 hours after discovery
-- **THEN** the damage report is timely
+### Requirement: Damage restoration
+The system SHALL record that damage is restored by whoever the borrower chooses and that the borrower's insurer pays for it.
 
-#### Scenario: Damage reported after 24 hours
-- **WHEN** the borrower reports damage more than 24 hours after discovery
-- **THEN** the damage report is late
+#### Scenario: Damaged work
+- **WHEN** a work is returned damaged
+- **THEN** the restorer is chosen by the borrower and the cost is paid by the borrower's insurer
 
-### Requirement: Borrower-funded damage restoration
-Damage SHALL be restored by whoever the borrower chooses, with payment made by the borrower's insurer.
+### Requirement: Lost works
+The system SHALL record that, when a work is lost, the borrower hands the museum an equivalent work.
 
-#### Scenario: Restoration provider is selected by the borrower
-- **WHEN** the borrower selects a restoration provider
-- **THEN** that provider can perform the damage restoration
+#### Scenario: Work lost
+- **WHEN** a work is lost during a loan
+- **THEN** the borrower must hand over an equivalent work
 
-#### Scenario: Insurer pays restoration
-- **WHEN** a selected restoration provider completes approved damage restoration
-- **THEN** the restoration cost is paid by the borrower's insurer
+### Requirement: Late return fee
+The system SHALL charge the borrower 100 euros for each day a work is returned after the agreed date.
 
-### Requirement: Equivalent replacement for lost works
-A lost work SHALL be replaced with an equivalent work.
-
-#### Scenario: Equivalent work replaces a lost work
-- **WHEN** a borrowed work is lost and an equivalent work is available
-- **THEN** the lost work is replaced by the equivalent work
-
-### Requirement: Late-return charge
-A late return SHALL be charged 100 euros per day.
-
-#### Scenario: One day late
-- **WHEN** a work is returned one day after the agreed return date
-- **THEN** the borrower is charged 100 euros
-
-#### Scenario: Three days late
-- **WHEN** a work is returned three days after the agreed return date
-- **THEN** the borrower is charged 300 euros
+#### Scenario: Work returned five days late
+- **WHEN** a work is returned five days after the agreed date
+- **THEN** the borrower is charged 500 euros
