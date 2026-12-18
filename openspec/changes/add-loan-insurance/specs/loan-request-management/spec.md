@@ -1,27 +1,19 @@
-# Spec Delta
+## ADDED Requirements
 
-## MODIFIED Requirements
+### Requirement: Insurance exemption for low-value works
+The system SHALL allow a loan of a work worth less than 10000 euros to proceed without insurance.
 
-### Requirement: Arrange approved loan insurance
-The museum SHALL arrange insurance for an approved artwork loan when the work is worth at least 10000 euros.
+#### Scenario: Work worth 8000 euros
+- **WHEN** a loan includes a work worth 8000 euros
+- **THEN** the loan may proceed without insurance
 
-#### Scenario: Insurance is arranged for an approved loan
-- **WHEN** an artwork loan has been approved
-- **AND** the artwork is worth at least 10000 euros
-- **THEN** the museum can arrange insurance for the loan
+#### Scenario: Work worth 20000 euros
+- **WHEN** a loan includes a work worth 20000 euros
+- **THEN** the loan requires insurance
 
-#### Scenario: Low-value work is exempt
-- **WHEN** an approved artwork loan is for a work worth less than 10000 euros
-- **THEN** the work can travel without insurance
+### Requirement: Insurance coverage period
+The system SHALL record that insurance cover runs from the moment the work leaves the museum gallery until it is back on its wall.
 
-#### Scenario: Insurance begins when work leaves gallery
-- **WHEN** a work requiring insurance leaves the museum gallery
-- **THEN** insurance coverage starts at that departure
-
-#### Scenario: Insurance ends when work returns to wall
-- **WHEN** a work requiring insurance is returned to its wall in the museum gallery
-- **THEN** insurance coverage ends after the work is back on its wall
-
-#### Scenario: Coverage remains active throughout the loan
-- **WHEN** a work requiring insurance is away from the museum gallery
-- **THEN** insurance coverage remains active until its return to the wall
+#### Scenario: Work in transit
+- **WHEN** a work is being shipped to or from the borrower
+- **THEN** it is covered by the insurance

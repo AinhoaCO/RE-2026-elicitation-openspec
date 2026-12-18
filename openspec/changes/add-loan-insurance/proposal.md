@@ -23,3 +23,8 @@ None.
 ## Impact
 
 This change modifies loan insurance requirements. It introduces a 10000-euro value threshold and a continuous insured period covering removal from the gallery, transport and exhibition, return travel, and return to the gallery wall.
+
+## Open questions (not confirmed in interview 2)
+- Who pays for the insurance, the museum or the borrower? Elena did not answer.
+- Is insurance mandatory for works worth 10000 euros or more? (Inferred, not stated.)
+- What happens at exactly 10000 euros?
