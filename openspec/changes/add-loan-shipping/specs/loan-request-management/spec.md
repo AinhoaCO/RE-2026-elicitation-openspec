@@ -1,36 +1,23 @@
-# Spec Delta
-
 ## ADDED Requirements
 
-### Requirement: Approved fine-art carrier selection
-The museum SHALL choose the carrier for an artwork loan from its approved list of fine-art carriers.
+### Requirement: Carrier selection
+The museum SHALL choose the carrier for a loan from its approved list of fine-art carriers.
 
-#### Scenario: Carrier is on the approved list
-- **WHEN** the museum selects a fine-art carrier that appears on the approved list
-- **THEN** the carrier selection satisfies the shipping requirement
+#### Scenario: Carrier on the approved list
+- **WHEN** the registrar assigns a carrier that is on the approved list
+- **THEN** the system accepts the assignment
 
-#### Scenario: Carrier is not on the approved list
-- **WHEN** the museum selects a fine-art carrier that does not appear on the approved list
-- **THEN** the carrier selection does not satisfy the shipping requirement
+#### Scenario: Carrier not on the approved list
+- **WHEN** the registrar assigns a carrier that is not on the approved list
+- **THEN** the system does not accept the assignment
 
-### Requirement: Custom crates for high-value works
-A work worth more than 200000 euros SHALL travel in a custom crate.
+### Requirement: Climate-controlled crates for high-value works
+The system SHALL require custom crates with climate control for works worth more than 200000 euros.
 
-#### Scenario: Work is worth exactly 200000 euros
-- **WHEN** a work worth exactly 200000 euros is prepared for transport
-- **THEN** custom-crate travel is not required by the high-value threshold
+#### Scenario: Work worth 250000 euros
+- **WHEN** a loan includes a work worth 250000 euros
+- **THEN** the shipment requires a custom crate with climate control
 
-#### Scenario: Work is worth more than 200000 euros
-- **WHEN** a work worth more than 200000 euros is prepared for transport
-- **THEN** the work must travel in a custom crate
-
-### Requirement: Climate control for high-value works
-A work worth more than 200000 euros SHALL travel with climate control.
-
-#### Scenario: High-value work has climate control
-- **WHEN** a work worth more than 200000 euros travels with climate control
-- **THEN** the transport satisfies the climate-control requirement
-
-#### Scenario: High-value work lacks climate control
-- **WHEN** a work worth more than 200000 euros travels without climate control
-- **THEN** the transport does not satisfy the climate-control requirement
+#### Scenario: Work worth 150000 euros
+- **WHEN** a loan includes a work worth 150000 euros
+- **THEN** a custom crate with climate control is not required

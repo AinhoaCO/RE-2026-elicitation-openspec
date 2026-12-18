@@ -23,3 +23,8 @@ None.
 ## Impact
 
 This change affects approved-loan shipping arrangements. It introduces carrier eligibility, a 200000-euro threshold, and mandatory custom-crate and climate-control requirements for works above that threshold.
+
+## Open questions (not confirmed in interview 2)
+- What packing do works worth 200000 euros or less get?
+- Who pays for transport?
+- How does the museum keep track of where a work is during transport? (Tracking was a main problem in interview 1.)
