@@ -23,3 +23,9 @@ None.
 ## Impact
 
 This change affects loan approval decisions and duration validation. It adds one additional approval authority for high-value works and may prevent loans exceeding six months or loans missing the required approvals from proceeding.
+
+## Open questions (not confirmed in interview 2)
+- Elena repeatedly mentioned a "committee" but never said who is on it or what it decides.
+- It is unclear whether the committee approves before or after the head of the registrar's office.
+- Can a loan be extended beyond six months?
+- Is the director's approval needed for a work worth exactly 100000 euros?
